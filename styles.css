@@ -1,0 +1,179 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ejercicio {
+    margin: 30px;
+    padding: 10px;
+}
+
+#btnColor {
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    background: blue;
+    color: white;
+    border-radius: 5px;
+}
+
+#btnColor:hover {
+    background: rgb(32, 114, 208);
+}
+
+.Encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+#formulario {
+    width: 250px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 8px;
+    border: 2px solid;
+    border-radius: 4px;
+}
+
+input.error {
+    border-color: red;
+}
+
+#mensaje {
+    color: red;
+    font-weight: bold;
+}
+
+#botonMenu {
+    padding: 10px;
+    background: #333;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#menu {
+    position: absolute;
+    top: 50px;
+    left: 10px;
+    display:flex;
+    flex-direction: column;
+    background: #eee;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#menu a {
+    padding: 5px 10px;
+    text-decoration: none;
+    color: black;
+}
+
+#menu a:hover {
+    background: pink;
+}
+
+.oculta {
+    display:none !important ;
+}
+
+#botonMenu:hover {
+    background: gray;
+    padding: 10px
+}
+.grande {
+width: 400px;
+height: 300px;
+border-radius: 8px;
+margin-bottom: 20px;
+border: 2px solid #333;
+}
+
+
+.miniaturas {
+display: flex;
+justify-content: center;
+gap: 15px;
+}
+
+
+.mini {
+width: 100px;
+height: 70px;
+cursor: pointer;
+border-radius: 5px;
+border: 2px solid transparent;
+transition: 0.3s;
+}
+
+
+.mini:hover {
+border-color: #555;
+}
+
+.fade {
+    animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#numero {
+  font-size: 60px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  transition: color 0.3s ease;
+  text-align: center;
+}
+
+#botones {
+  display: flex;
+  gap: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #0078ff;
+  color: white;
+  transition: transform 0.1s ease, background 0.2s;
+}
+
+button:hover {
+  background-color: #005fcc;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.negativo {
+  color: red;
+}
+
